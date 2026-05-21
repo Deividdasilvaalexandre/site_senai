@@ -1,0 +1,28 @@
+body{
+    background-color: green;
+    color: white;
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+.foto_arduino,
+.foto_clp,
+.foto_termopar,
+.foto_ntc,
+.foto_ptc,
+.foto_lm35,
+.foto_ds18b20,
+.foto_ultrassonico,
+.foto_de_cor,
+.foto_vibracao,
+.foto_ldr,
+.foto_rele,
+.foto_led,
+.foto_buzzer,
+.foto_servo,
+.foto_motor,
+.foto_multimetro{
+width: 300px;
+height: 260px;
+border-radius: 4px;
+}
